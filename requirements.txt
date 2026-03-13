@@ -1,0 +1,13 @@
+fastapi==0.104.1                 # Web framework for building APIs
+uvicorn[standard]==0.24.0        # ASGI server to run the FastAPI application
+sqlalchemy==2.0.23               # SQL toolkit and ORM for database interaction
+alembic==1.13.0                  # Database migration tool for SQLAlchemy
+asyncpg==0.29.0                  # Async PostgreSQL driver
+python-jose[cryptography]==3.3.0 # Library for JSON Web Tokens (JWT)
+passlib[bcrypt]==1.7.4           # Password hashing library
+bcrypt==4.0.1                    # Password hashing algorithm support
+email-validator==2.1.0.post1     # Email address validation
+pydantic==2.5.2                  # Data validation and settings management
+pydantic-settings==2.1.0         # Settings management for Pydantic
+python-multipart==0.0.6          # Support for parsing multipart form data
+websockets==12.0                 # WebSocket protocol implementation for real-time features
